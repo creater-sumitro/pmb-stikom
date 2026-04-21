@@ -1,0 +1,1 @@
+# TODO for Attractive Box Model on home.jsx&#10;&#10;- [x] 1. Edit src/pages/home.jsx - Add <div className="home-container"> wrapper around all content&#10;- [x] 2. Edit src/style/com.css - Add .home-container CSS with box model (gradient bg, shadow, responsive)&#10;- [x] 3. Verify CSS import (confirmed via src/App.css @import) and suggest npm run dev&#10;- [x] 4. Complete task
